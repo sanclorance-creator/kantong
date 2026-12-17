@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <rect width="512" height="512" rx="118" fill="#3629B7"/>
-  <circle cx="430" cy="84" r="140" fill="#5655B9" fill-opacity="0.45"/>
-  <circle cx="76" cy="442" r="110" fill="#5655B9" fill-opacity="0.28"/>
-  <!-- Minimal geometric pocket / wallet silhouette with fold -->
-  <rect x="112" y="148" width="288" height="224" rx="44" fill="#FFFFFF"/>
-  <path d="M112 204C112 173.072 137.072 148 168 148H344C374.928 148 400 173.072 400 204V212H112V204Z" fill="#E8E6FA"/>
-  <path d="M156 148V132C156 116.536 168.536 104 184 104H300C315.464 104 328 116.536 328 132V148" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
-  <rect x="292" y="232" width="124" height="68" rx="34" fill="#3629B7"/>
-  <circle cx="328" cy="266" r="14" fill="#FFFFFF"/>
+  <!-- Kantong: saku tinta di atas kertas, uang kertas menyembul, jahitan putus-putus -->
+  <rect width="512" height="512" rx="112" fill="#F4F1EA"/>
+  <rect x="190" y="96" width="150" height="190" rx="14" transform="rotate(-10 265 190)" fill="#1D6B45"/>
+  <rect x="214" y="122" width="102" height="138" rx="8" transform="rotate(-10 265 190)" stroke="#F4F1EA" stroke-opacity="0.55" stroke-width="6"/>
+  <path d="M120 176H392V312C392 352 350 380 256 414C162 380 120 352 120 312V176Z" fill="#1C1B18"/>
+  <path d="M120 176H392" stroke="#1C1B18" stroke-width="10" stroke-linecap="round"/>
+  <path d="M146 206H366V308C366 336 332 358 256 386C180 358 146 336 146 308V206Z" stroke="#F4F1EA" stroke-width="7" stroke-dasharray="16 13" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
