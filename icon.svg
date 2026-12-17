@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="118" fill="#3629B7"/>
+  <circle cx="430" cy="84" r="140" fill="#5655B9" fill-opacity="0.45"/>
+  <circle cx="76" cy="442" r="110" fill="#5655B9" fill-opacity="0.28"/>
+  <!-- Minimal geometric pocket / wallet silhouette with fold -->
+  <rect x="112" y="148" width="288" height="224" rx="44" fill="#FFFFFF"/>
+  <path d="M112 204C112 173.072 137.072 148 168 148H344C374.928 148 400 173.072 400 204V212H112V204Z" fill="#E8E6FA"/>
+  <path d="M156 148V132C156 116.536 168.536 104 184 104H300C315.464 104 328 116.536 328 132V148" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <rect x="292" y="232" width="124" height="68" rx="34" fill="#3629B7"/>
+  <circle cx="328" cy="266" r="14" fill="#FFFFFF"/>
+</svg>
